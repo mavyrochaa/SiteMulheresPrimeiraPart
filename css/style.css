@@ -1,0 +1,150 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/* BODY */
+body {
+  background-color: #e8dfd2;
+}
+
+/* ========================= */
+/* PRIMEIRA PARTE (HERO) */
+/* ========================= */
+
+.primeira-parte {
+  background-color: #d9aeb3;
+  padding: 20px 80px 80px;
+  border-radius: 0 0 30px 30px;
+  display: flex;
+  flex-direction: column;
+}
+
+/* MENU */
+.menu {
+  display: flex;
+  margin-bottom: 40px;
+}
+
+.menu ul {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+}
+
+.menu a {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 27px;
+  letter-spacing: 2px;
+  text-decoration: none;
+  color: #2F4157;
+}
+
+/* HERO CONTEÚDO */
+.conteudo-hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 60px;
+}
+
+/* TEXTO */
+.texto-hero h1 {
+  font-family: 'Russo One', sans-serif;
+  font-size: 48px;
+  color: #2F4157;
+}
+
+.texto-hero h2 {
+  font-family: 'Russo One', sans-serif;
+  font-size: 36px;
+  color: #D0EBFD;
+  margin: 10px 0;
+}
+
+.texto-hero p {
+  font-family: 'Livvic', sans-serif;
+  font-size: 18px;
+  font-weight: 600;
+  margin: 15px 0;
+  color: #2F4157;
+}
+
+/* BOTÃO */
+.texto-hero button {
+  font-family: 'Livvic', sans-serif;
+  font-weight: 600;
+  background-color: #f1f1f1;
+  border: none;
+  padding: 12px 22px;
+  border-radius: 25px;
+  cursor: pointer;
+}
+
+/* IMAGEM */
+.imagem-hero img {
+  width: 550px;
+  max-width: 100%;
+}
+
+/* ========================= */
+/* SEGUNDA PARTE */
+/* ========================= */
+
+.segunda-parte {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.titulo-secao {
+  font-family: 'Russo One', sans-serif;
+  font-size: 28px;
+  color: #2F4157;
+  margin-bottom: 40px;
+}
+
+/* CARDS */
+.lista-cards {
+  display: flex;
+  justify-content: center;
+  gap: 80px;
+  flex-wrap: wrap;
+}
+
+/* CARD */
+.card-mulher {
+  width: 220px;
+  text-decoration: none;
+  color: inherit;
+  text-align: center;
+  transition: 0.3s;
+}
+
+.card-mulher:hover {
+  transform: scale(1.05);
+}
+
+/* IMAGEM */
+.card-mulher img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 15px;
+}
+
+/* NOME */
+.card-mulher h3 {
+  font-family: 'Livvic', sans-serif;
+  font-weight: 600;
+  color: #2F4157;
+}
+
+/* TEXTO */
+.card-mulher p {
+  font-family: 'Livvic', sans-serif;
+  font-weight: 700;
+  font-size: 14px;
+  color: #555;
+  margin-top: 5px;
+}
