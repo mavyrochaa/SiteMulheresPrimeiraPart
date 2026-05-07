@@ -1,0 +1,41 @@
+# Mulheres da Computação
+
+Projeto desenvolvido em HTML e CSS com o objetivo de destacar a importância das mulheres na área da tecnologia e da computação.
+
+## Objetivo do Projeto
+O site foi criado para apresentar mulheres que marcaram a história da computação, mostrando suas contribuições para a tecnologia e incentivando o reconhecimento feminino na área.
+
+## Tecnologias Utilizadas
+- HTML5
+- CSS3
+- JavaScript
+
+## Estrutura do Site
+
+### Página Inicial
+Apresenta o tema do projeto e uma introdução sobre mulheres na computação.
+
+### Navbar
+Barra de navegação utilizada para acessar as diferentes seções do site.
+
+### Páginas das Personalidades
+Foram desenvolvidas páginas informativas sobre:
+- Ada Lovelace
+- Grace Hopper
+- Margaret Hamilton
+- Radia Perlman
+
+### Tela de Usuário
+Área organizada em cards contendo informações do usuário.
+
+### Rodapé
+Seção final do site contendo informações complementares do projeto.
+
+## Organização do Projeto
+Os códigos HTML e CSS foram separados e organizados em divisões e classes para facilitar a manutenção e evitar conflitos.
+
+## Integrantes
+- Coloque os nomes do grupo aqui
+
+## Status do Projeto
+Projeto em fase final de desenvolvimento.
